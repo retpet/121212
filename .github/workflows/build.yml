@@ -26,3 +26,4 @@ jobs:
         with:
           name: watcher-mod
           path: mdk/build/libs/*.jar
+ 
