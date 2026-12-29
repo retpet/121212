@@ -1,0 +1,3 @@
+item.watcher.scalpel.name=Scalpel of Silence
+entity.watcher.name=Watcher
+death.attack.watcher=%1$s was caught by the Watcher
